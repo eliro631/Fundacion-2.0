@@ -1,0 +1,373 @@
+*{
+	padding: 0px;
+	margin: 0px;
+	font-size: 17px;
+	font-family: "Parkinsans", sans-serif;
+    text-align: justify;
+    
+    
+}
+
+body{
+    background: #ededed;
+    height: 2000px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    padding: none;
+    margin-left: 5%;
+    font-size: 20px;
+}
+
+.primero{
+    margin-left: 9%;
+}
+
+.menu{
+    background: #62a33b;      
+    width: 100%;             
+    height: 60px;          
+    padding-top: 30px;     
+    /*position: fixed;*/
+    top: 0;
+    left: 0; 
+    box-shadow: 4px 4px 10px rgba(1, 2, 1, 0.2); 
+    z-index: 1000;
+}
+
+h2{
+    color: white;
+    text-align: center;
+}
+
+h1{
+    color: #62a33b;
+    margin-top: 20px;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+/*Este es el 3er div */
+
+
+/*Comienzo con los slider-----------------------------------------------------------------------------------------------------*/
+
+.slider-contenedor {
+            width: 90%;
+            height: 300px;    /* Altura del slider */
+            position: relative;
+            overflow: hidden; /* Oculta lo que se sale del marco */
+            border-radius: 11px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            background-color: #ffffff66;
+            margin: 55px /*era 128 (por si acaso coloco otra vez fixed*/ auto 40px auto;
+            background-image: linear-gradient(rgba(0, 74, 140, 1.5));
+        }
+
+        /* 3. PISTA DESLIZANTE (El tren de imágenes) */
+        .slider-track {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s ease-in-out; /* La magia de la animación suave */
+        }
+
+        /* 4. CADA DIAPOSITIVA INDIVIDUAL */
+        .slide {
+            min-width: 100%;
+            height: 100%;
+        }
+
+        /*Aqui puedo mejorar la transparencia de la imagen*/
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            opacity: 0.6; 
+            
+        }
+
+        /* 5. BOTONES DE FLECHAS (Anterior / Siguiente) */
+        .boton-slider {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.4);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 20px;
+            transition: 0.3s;
+            z-index: 10; /* Asegura que estén encima de la foto */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        
+
+        .prev { left: 15px; }
+        .next { right: 15px; }
+
+        /* 6. PUNTOS DE NAVEGACIÓN (Pagination Dots) */
+        .puntos-contenedor {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 12px;
+            z-index: 10;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+
+        .punto {
+            width: 8px;
+            height: 8px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+    
+
+        /* CLASE ACTIVA: Se aplica al punto de la imagen actual */
+        .punto.activo {
+            background-color: #ededed; /* VERDE DEL LOGO */
+        }
+
+/*Aqui comienzo con los doctores*/
+
+
+.med-slider-container {
+    background-color: #6a9c48; 
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 30px;
+}
+
+
+.med-track {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-top: 40px;
+    padding: 0 20px; 
+    scroll-padding: 0 20px; 
+    scrollbar-width: none;
+    margin-bottom: 20px;
+}
+
+.med-track::-webkit-scrollbar {
+    display: none;
+}
+
+.med-card {
+    flex: 0 0 calc(50% - 10px); 
+    scroll-snap-align: start;
+    scroll-snap-stop: always; 
+    background-color: white;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.med-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*Aqui termine el segundo slider*/
+
+h3{
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+p{
+    color: white;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 5px
+}
+
+.texto_inf{
+    color: #62a33b;
+    text-align: justify;
+    padding: 0 5%;
+    font-size: 15px;
+}
+
+
+.fundadores-container {
+    display: flex; 
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px; /* Esta es la separación inteligente entre cada persona */
+    text-align: center;
+    padding: 20px;
+}
+
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80px;
+    cursor: pointer;
+    transition: transform 0.3s ease; 
+}
+
+
+.perfil img {
+    height: 50px;
+    width: 50px;
+    background-color: #6a9c48;
+    padding: 5px;
+    border-radius: 50%;
+    transition: all 0.5s ease; 
+}
+
+.perfil p {
+    color: #6a9c48;
+    font-size: 11px;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: color 0.5s ease; 
+}
+
+.perfil:hover img {
+    background-color: #004a8c; 
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.perfil:hover p {
+    color: #004a8c;
+}
+
+.mision{
+    height: 400px;
+    width: 100%;
+    background: #6a9c48;
+    margin-top: 20px;
+}
+/*Mision*/
+
+
+/*Sopa de letras Vision*/
+/* Contenedor para centrar todo */
+.seccion-sopa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Caja de texto de la visión */
+.vision-box {
+    padding: 0px 5% 0px 5%;
+    border-radius: 12px;
+    max-width: 400px;
+    margin-bottom: 25px;
+    margin-top: 10px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+
+/* Espacios en blanco del texto */
+.hueco {
+    display: inline-block;
+    border-bottom: 2px solid #ccc;
+    color: #ccc;
+    font-weight: bold;
+    min-width: 50px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.hueco.resuelto {
+    border-bottom: none;
+    font-size: 1.1em;
+    animation: pop 0.5s ease;
+}
+
+/* Tablero de letras */
+.sopa-container {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* 7 columnas */
+    gap: 5px;
+    padding: 10px;
+    touch-action: none; 
+    user-select: none;
+    -webkit-user-select: none;
+    width: 80%;
+    margin-bottom: 50px;
+}
+
+/* Cada letra individual */
+.letra {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eee;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+    transition: transform 0.1s;
+}
+
+/* Estilo gris mientras arrastras */
+.seleccionando {
+    background-color: #555;
+    color: white;
+    transform: scale(0.95);
+    border-radius: 10px;
+}
+
+/* Estilo final cuando ganas */
+.encontrada {
+    font-weight: 900;
+    border-radius: 10px;
+}
+
+/* Animación de rebote */
+@keyframes pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+/*Texto de la sopa de letras*/ 
+
+.texto_sopa{
+    color: #6a9c48;
+    font-size: 15px;
+    text-align: justify;
+}
+
+.vision-box .texto_inf{
+    padding: 0px;
+}

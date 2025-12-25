@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Salud y Vida Venezuela</title>
+	<link rel="stylesheet" type="text/css" href="fundacion.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo.jpeg">
+</head>
+<body>
+	<div class="menu">
+        <a href="#" class="primero">Inicio</a>
+        <a href="#">Sobre Nosotros</a>
+        <a href="#">Doctores</a>
+    </div>
+
+
+
+<!----Aqui es donde se encuentra el slider----->
+   <div class="slider-contenedor">
+        
+        <div class="slider-track" id="track">
+            <div class="slide">
+                <img src="img/img_1.jpg" alt="Imagen 1">
+            </div>
+            <div class="slide">
+                <img src="img/doctores_2.jpg" alt="Imagen 2">
+            </div>
+            <div class="slide">
+                <img src="img/doctores_3.jpg" alt="Imagen 3">
+            </div>
+            <div class="slide">
+                <img src="img/doctores_4.jpg" alt="Imagen 4">
+            </div>
+        </div>
+
+       
+
+        <div class="puntos-contenedor">
+            <div class="punto activo" onclick="irAlSlide(0)"></div>
+            <div class="punto" onclick="irAlSlide(1)"></div>
+            <div class="punto" onclick="irAlSlide(2)"></div>
+            <div class="punto" onclick="irAlSlide(3)"></div>
+        </div>
+
+    </div>
+<!--Aqui termina el slider------------------------------------------------------------------------------->
+
+   </div>
+
+
+   <h1>Doctores</h2>
+    <!---Aqui comienzo el siguiente slider-->
+    <div class="med-slider-container">
+    <div class="med-track">
+        
+        <div class="med-card" >
+        <!--Para colocar la funcion foto() Que se usa para obtener mas informacion del doctor, se aplica el onclick() en las mismas img-->
+            <img src="https://img.freepik.com/foto-gratis/cientifica-trabajando-laboratorio_23-2148969982.jpg" alt="Img 1">
+        </div>
+
+        <div class="med-card">
+            <img src="https://img.freepik.com/foto-gratis/doctor-brazos-cruzados-sobre-fondo-blanco_1368-5790.jpg" alt="Img 2">
+        </div>
+
+        <div class="med-card">
+            <img src="https://img.freepik.com/foto-gratis/doctora-llevando-bata-laboratorio-carpeta_23-2148814272.jpg" alt="Img 3">
+        </div>
+
+        <div class="med-card">
+            <img src="https://img.freepik.com/foto-gratis/retrato-exitoso-medico-medico-varon-maduro_171337-5079.jpg" alt="Img 4">
+        </div>
+    </div>
+    <h3>¿Te gustaria saber mas de nosotros?</h3>
+    <p>Presiona la imagen para mas informacion</p>
+    </div>
+<!--Aqui termina el 2do slider-->
+    <h1>¿Quienes somos?</h1>
+    <p class="texto_inf">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem expedita consequuntur aspernatur dolores cumque minus voluptate, molestiae possimus voluptates? Ea fuga aspernatur velit facilis consectetur neque deleniti, eum voluptatem eaque?</p>
+<!---Fundadores-->
+    <div class="fundadores-container">
+    
+    <div class="perfil">
+        <img src="svg/man.svg" id="especial">
+        <p class="pri">Secretaria</p>
+    </div>
+
+    <div class="perfil">
+        <img src="svg/man.svg" class="dos">
+        <p>Administración</p>
+    </div>
+
+    <div class="perfil">
+        <img src="svg/man.svg">
+        <p>Ingeniería</p>
+    </div>
+
+    <div class="perfil">
+        <img src="svg/man.svg" class="dos">
+        <p>Medicina</p>
+    </div>
+
+    <div class="perfil">
+        <img src="svg/man.svg">
+        <p>Arquitectura</p>
+    </div>
+    </div>
+    <!--Aqui termina el espacio de los fundadores-->
+    <div class="mision">
+
+    </div>
+    <!--Aqui comienza la vision (sopa de letras)-->
+    <div class="seccion-sopa">
+    
+    <div class="vision-box">
+        <h1>Nuestra Visión</h1>
+        <p class="texto_inf">
+            Brindar <span class="hueco" id="word-SALUD"></span> integral con calidez, 
+            promoviendo la <span class="hueco" id="word-VIDA"></span>. 
+            Trabajamos con <span class="hueco" id="word-AMOR"></span> para dar 
+            <span class="hueco" id="word-AYUDA"></span> y construir 
+            <span class="hueco" id="word-PAZ"></span>.
+        </p>
+    </div>
+
+    <div class="sopa-container" id="tablero"></div>
+
+</div>
+
+
+<script type="text/javascript" src="fundacion.js"></script>
+</body>
+</html>
